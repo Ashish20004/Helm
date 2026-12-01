@@ -1,0 +1,6 @@
+deployment:
+  replicas: 2
+  imageVersion: 1.21.6
+  changeCause: "Initial deployment of nginx"
+service:
+  type: ClusterIP
