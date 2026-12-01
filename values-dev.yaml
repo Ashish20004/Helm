@@ -1,0 +1,4 @@
+deployment:
+  replicas: 5
+  imageVersion: 1.21.8
+  changeCause: "upgrade to new version"
